@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vistula | Spring greeting</title>
+    <style>
+        body { margin: 0; background: #f1f8fa; color: #073749; font: 1rem/1.5 system-ui; }
+        main { margin: 8vh auto; width: min(88%, 32rem); text-align: center; }
+        h1 { font-size: clamp(2rem, 6vw, 3rem); overflow-wrap: anywhere; }
+        input, button { padding: .75rem; border: 1px solid #007582; border-radius: .4rem; font: inherit; }
+        button { background: #006b76; color: white; cursor: pointer; }
+        form { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
+    </style>
+</head>
+<body>
+<main>
+    <img th:src="@{/images/vistula.png}" alt="Vistula University" width="143" height="162">
+    <h1 th:text="|Hello, ${name}!|">Hello, World!</h1>
+    <p><label for="name">Who would you like to greet?</label></p>
+    <form action="/greeting" method="get">
+        <input id="name" name="name" placeholder="Your name">
+        <button type="submit">Say hello</button>
+    </form>
+</main>
+</body>
+</html>
