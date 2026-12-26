@@ -1,6 +1,6 @@
 # FirstSpringApp
 
-Exercise 16, task 1. A Spring MVC controller serves plain text and a Thymeleaf page.
+ task 1. A Spring MVC controller serves plain text and a Thymeleaf page.
 
 ## Run
 
